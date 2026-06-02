@@ -1,0 +1,51 @@
+{
+  "Next.js": {
+    "status": "FAIL",
+    "elapsed_s": 69.5291,
+    "runtime_s": 69.5291,
+    "avg_cpu_pct": 44.0,
+    "peak_cpu_pct": 100.0,
+    "avg_ram_pct": 39.1,
+    "peak_ram_pct": 40.6,
+    "cpu_avg_pct": 44.0,
+    "cpu_peak_pct": 100.0,
+    "ram_avg_pct": 39.1,
+    "ram_peak_pct": 40.6,
+    "cpu_freq_current_mhz": 1200.0,
+    "cpu_freq_max_mhz": 1200.0,
+    "resource_samples": 137,
+    "error": "Traceback (most recent call last):\n  File \"C:\\Files\\workflow_benchmark\\core\\executor.py\", line 113, in run\n    result = suite.run(config)\n  File \"C:\\Files\\workflow_benchmark\\suites\\nextjs_suite.py\", line 79, in run\n    run_command_logged([pkg_mgr, \"run\", \"build\"], cwd=project_dir, label=\"next build\", env=env, heartbeat_s=15.0)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Files\\workflow_benchmark\\core\\helpers.py\", line 64, in run_command_logged\n    proc = subprocess.Popen(\n        command,\n    ...<5 lines>...\n        bufsize=1,\n    )\n  File \"C:\\Python314\\Lib\\subprocess.py\", line 1039, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        pass_fds, cwd, env,\n                        ^^^^^^^^^^^^^^^^^^^\n    ...<5 lines>...\n                        gid, gids, uid, umask,\n                        ^^^^^^^^^^^^^^^^^^^^^^\n                        start_new_session, process_group)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\subprocess.py\", line 1553, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n                             # no special security\n                             ^^^^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n                             cwd,\n                             ^^^^\n                             startupinfo)\n                             ^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] The system cannot find the file specified\n"
+  },
+  "_meta": {
+    "total_elapsed_s": 69.54,
+    "benchmark_version": "3.0.0",
+    "overall_score": 25.0,
+    "category_scores": {
+      "DATA SCIENCE SCORE": 0.0,
+      "DEVELOPER SCORE": 100.0,
+      "MULTITASK SCORE": 0.0,
+      "STORAGE SCORE": 0.0
+    },
+    "machine_summary": {
+      "cpu": null,
+      "logical_cores": null,
+      "physical_cores": null,
+      "ram_total": null,
+      "ram_available": null,
+      "windows_release": null,
+      "windows_version": null,
+      "battery_percent": null,
+      "battery_charging": null,
+      "power_source": null,
+      "power_plan": null,
+      "python_version": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "node_version": "v24.16.0",
+      "npm_version": "11.13.0",
+      "git_version": "git version 2.54.0.windows.1"
+    },
+    "timestamp": "2026-06-03T05:18:52.575311",
+    "python_version": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

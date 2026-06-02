@@ -1,0 +1,91 @@
+============================================================
+  WORKFLOW BENCHMARK REPORT
+  Generated: 2026-06-03 05:39:10
+============================================================
+
+CATEGORY SCORES
+  DATA SCIENCE SCORE : 99.6 / 100
+  DEVELOPER SCORE    : 97.4 / 100
+  MULTITASK SCORE    : 51.6 / 100
+  STORAGE SCORE      : 76.9 / 100
+  AI SCORE             : 100.0 / 100
+  BROWSER SCORE        : 100.0 / 100
+  OVERALL SCORE      : 85.1 / 100
+
+SYSTEM
+  CPU         : Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+  Cores       : 6 physical / 8 logical
+  RAM Total   : 23.75 GB
+  RAM Avail   : 15.00 GB
+  Windows     : 11 (10.0.26200)
+  Power Source: AC
+  Battery     : 100%
+  Node        : v24.16.0
+  Git         : git version 2.54.0.windows.1
+
+DISK
+  Seq Write   : N/A (N/As)
+  Seq Read    : N/A (N/As)
+  Rand Write   : N/A (N/As)
+  Rand Read    : N/A (N/As)
+  Status      : N/A
+
+DATA SCIENCE
+  Pandas Groupby   : 0.0152s   [PASS]
+  Pandas Merge     : 0.0344s   [PASS]
+  Pandas Pivot     : 0.0203s   [PASS]
+  Pandas Rolling   : 0.0167s   [PASS]
+  NumPy Matmul     : 0.2162s   [PASS]
+  NumPy Sort       : 0.1241s   [PASS]
+  NumPy VecOps     : 1.1614s   [PASS]
+  RandomForest     : 15.9153s   [PASS]
+  LogisticReg      : 0.2159s   [PASS]
+  SVM              : 0.9639s   [PASS]
+  XGBoost Train    : 0.556s   [PASS]
+  E2E Pipeline     : N/As   [FAIL]
+  E2E RF Train     : N/As   [FAIL]
+  E2E XGBoost      : N/As   [FAIL]
+
+SOFTWARE DEVELOPMENT
+  SQLite Insert    : 0.1011s [PASS]
+  SQLite Query     : N/As [PASS]
+  JSON Serialize   : 0.5608s (N/A MB) [PASS]
+  JSON Deserialize : 0.609s [PASS]
+  FS Create Files  : 0.823s [PASS]
+  FS Traversal     : N/As [PASS]
+  FS Hashing       : N/As [PASS]
+  FS Delete        : N/As [PASS]
+  Next.js Install  : N/As [PASS]
+  Next.js Build    : N/As cold / N/As warm [PASS]
+  Git Add          : 10.0201s [PASS]
+  Git Commit       : 2.0121s [PASS]
+  Git Checkout     : 0.5077s [PASS]
+  Python Env Create: 16.5281s [PASS]
+  Python Env Inst. : 150.1852s [PASS]
+  Python Env Import: 23.0461s [PASS]
+
+STORAGE
+  Compression Gen  : 0.2035s [PASS]
+  Compression Zip  : 4.2926s [PASS]
+  Compression Ext  : 0.387s [PASS]
+  Compression Ratio: 0.3319 (33.19%)
+
+CONCURRENT WORKLOAD
+  Runtime          : 30.5844s   [PASS]
+  Avg CPU          : 49.8%
+  Peak CPU         : 69.4%
+  Avg RAM          : 36.0%
+  Peak RAM         : 36.0%
+
+BATTERY SNAPSHOT
+  Percent          : N/A%
+  Charging         : N/A
+  Est. Remaining   : N/A min
+  Stress Duration  : N/As
+  Battery Drop     : N/A%
+  Drain per Hour   : N/A%
+
+============================================================
+  TOTAL BENCHMARK TIME : 480.8s
+  OVERALL SCORE        : 85.1 / 100
+============================================================

@@ -1,0 +1,73 @@
+{
+  "Pandas": {
+    "status": "PASS",
+    "groupby_s": 0.0145,
+    "merge_s": 0.0221,
+    "pivot_s": 0.0162,
+    "rolling_s": 0.0149,
+    "elapsed_s": 0.1485,
+    "runtime_s": 0.1485,
+    "avg_cpu_pct": 0.0,
+    "peak_cpu_pct": 0.0,
+    "avg_ram_pct": 37.4,
+    "peak_ram_pct": 37.4,
+    "cpu_avg_pct": 0.0,
+    "cpu_peak_pct": 0.0,
+    "ram_avg_pct": 37.4,
+    "ram_peak_pct": 37.4,
+    "cpu_freq_current_mhz": 1200.0,
+    "cpu_freq_max_mhz": 1200.0,
+    "resource_samples": 1
+  },
+  "Next.js": {
+    "status": "PASS",
+    "create_s": 38.0425,
+    "build_s": 6.0358,
+    "total_nextjs_s": 44.0783,
+    "elapsed_s": 50.9274,
+    "runtime_s": 50.9274,
+    "avg_cpu_pct": 47.8,
+    "peak_cpu_pct": 91.4,
+    "avg_ram_pct": 40.0,
+    "peak_ram_pct": 42.5,
+    "cpu_avg_pct": 47.8,
+    "cpu_peak_pct": 91.4,
+    "ram_avg_pct": 40.0,
+    "ram_peak_pct": 42.5,
+    "cpu_freq_current_mhz": 1200.0,
+    "cpu_freq_max_mhz": 1200.0,
+    "resource_samples": 101
+  },
+  "_meta": {
+    "total_elapsed_s": 51.84,
+    "benchmark_version": "3.0.0",
+    "overall_score": 25.0,
+    "category_scores": {
+      "DATA SCIENCE SCORE": 100.0,
+      "DEVELOPER SCORE": 0.0,
+      "MULTITASK SCORE": 0.0,
+      "STORAGE SCORE": 0.0
+    },
+    "machine_summary": {
+      "cpu": null,
+      "logical_cores": null,
+      "physical_cores": null,
+      "ram_total": null,
+      "ram_available": null,
+      "windows_release": null,
+      "windows_version": null,
+      "battery_percent": null,
+      "battery_charging": null,
+      "power_source": null,
+      "power_plan": null,
+      "python_version": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "node_version": "v24.16.0",
+      "npm_version": "11.13.0",
+      "git_version": "git version 2.54.0.windows.1"
+    },
+    "timestamp": "2026-06-03T05:20:15.055051",
+    "python_version": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}
